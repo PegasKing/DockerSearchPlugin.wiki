@@ -5,4 +5,5 @@ The results are similar to the following
 2. Find the real Tag
 open websit [https](https://hub.docker.com/)
 search image name , e.g 'goharbor/redis-photon'
+![](https://github.com/PegasKing/DockerSearchPlugin/blob/main/help/result.png)
 
